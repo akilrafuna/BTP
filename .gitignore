@@ -1,0 +1,14 @@
+# Only the site goes to GitHub. Internal notes, the 3D studio, Flow masters and old versions stay local.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/tower.html
+!/media/
+/media/*
+!/media/web/
+!/media/seq/
+# clay clips the site never plays
+/media/web/V01*
+/media/web/V12*
